@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build RPi Monitor",
+      "type": "shell",
+      "command": "/usr/bin/g++",
+            "args": [
+        "-std=c++17",
+        "-g",
+        "-O2",
+        "${workspaceFolder}/main.cpp",
+        "-pthread",
+        "-lcpp-httplib",
+        "-o",
+        "${workspaceFolder}/rpi_monitor"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Compile main.cpp with pthread support"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Compiled binaries and object files
+rpi_monitor
+*.o
+*.out
+
+# Local single-header copy (if any)
+httplib.h
+
+# Editor & OS files
+.DS_Store
+*.swp

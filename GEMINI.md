@@ -1,0 +1,1 @@
+/home/johan/rpi_monitor/AGENTS.md
